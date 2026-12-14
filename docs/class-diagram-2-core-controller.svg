@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1622" height="1053" viewBox="0 0 1622 1053">
+<rect width="1622" height="1053" fill="#ffffff"/>
+<text x="32" y="40" text-anchor="start" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Class Diagram — Core &amp; Controller (alur request)</text>
+<text x="32" y="62" text-anchor="start" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#64748b">index.php → App::handle() → Router::resolve() → Controller::action() → Response::send()</text>
+<path d="M810.5 236 L810.5 290" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="6 4"/>
+<path d="M137.0 290 L1286.0 290" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="6 4"/>
+<path d="M137.0 290 L137.0 330" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="6 4"/>
+<path d="M131.0 320 L137.0 330 L143.0 320" fill="none" stroke="#94a3b8" stroke-width="1.3"/>
+<path d="M837.5 290 L837.5 330" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="6 4"/>
+<path d="M831.5 320 L837.5 330 L843.5 320" fill="none" stroke="#94a3b8" stroke-width="1.3"/>
+<path d="M1060.0 290 L1060.0 330" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="6 4"/>
+<path d="M1054.0 320 L1060.0 330 L1066.0 320" fill="none" stroke="#94a3b8" stroke-width="1.3"/>
+<path d="M1286.0 290 L1286.0 330" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="6 4"/>
+<path d="M1280.0 320 L1286.0 330 L1292.0 320" fill="none" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="818.5" y="267.0" text-anchor="start" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#64748b">«use / create»</text>
+<path d="M811.0 567 L811.0 527" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M359.5 527 L1286.0 527" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M359.5 527 L359.5 477" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M353.5 487 L359.5 477 L365.5 487" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M598.5 527 L598.5 477" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M592.5 487 L598.5 477 L604.5 487" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M837.5 527 L837.5 447" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M831.5 457 L837.5 447 L843.5 457" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M1060.0 527 L1060.0 447" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M1054.0 457 L1060.0 447 L1066.0 457" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M1286.0 527 L1286.0 447" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M1280.0 457 L1286.0 447 L1292.0 457" fill="none" stroke="#475569" stroke-width="1.3"/>
+<text x="819.0" y="551.0" text-anchor="start" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#64748b">association</text>
+<path d="M811.0 771 L811.0 804" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M465.5 804 L1160.0 804" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M465.5 804 L465.5 838" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M703.5 804 L703.5 838" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M927.5 804 L927.5 838" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M1160.0 804 L1160.0 838" fill="none" stroke="#475569" stroke-width="1.3"/>
+<polygon points="811.0,758 803.0,771 819.0,771" fill="#fff" stroke="#475569" stroke-width="1.3"/>
+<path d="M1381 360 L1407 360" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="6 4"/>
+<path d="M1397 354 L1407 360 L1397 366" fill="none" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="32" y="1023" text-anchor="start" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b">App membuat Container dan Controller per request; Controller hanya mengembalikan Response (tidak echo/header) sehingga alurnya dapat diuji tanpa web server.</text>
+<g><rect x="669" y="90" width="283" height="146" rx="6" fill="#fff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M669 96 a6 6 0 0 1 6 -6 h271 a6 6 0 0 1 6 6 v30 h-283 z" fill="#f1f5f9" stroke="none"/>
+<text x="810.5" y="105" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#64748b">«kernel»</text>
+<text x="810.5" y="120" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">App</text>
+<line x1="669" x2="952" y1="126" y2="126" stroke="#64748b" stroke-width="1"/>
+<text x="679" y="141" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- config: array</text>
+<text x="679" y="156" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- session: Session</text>
+<text x="679" y="171" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- view: View</text>
+<line x1="669" x2="952" y1="181" y2="181" stroke="#64748b" stroke-width="1"/>
+<text x="679" y="196" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ handle(r: Request): Response</text>
+<text x="679" y="211" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">- errorPage(status, title, e): Response</text>
+<text x="679" y="226" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">- log(e: Throwable): void</text>
+</g>
+<g><rect x="32" y="330" width="210" height="87" rx="6" fill="#fff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M32 336 a6 6 0 0 1 6 -6 h198 a6 6 0 0 1 6 6 v16 h-210 z" fill="#f1f5f9" stroke="none"/>
+<text x="137.0" y="346" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Router</text>
+<line x1="32" x2="242" y1="352" y2="352" stroke="#64748b" stroke-width="1"/>
+<text x="42" y="367" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- routes: array</text>
+<line x1="32" x2="242" y1="377" y2="377" stroke="#64748b" stroke-width="1"/>
+<text x="42" y="392" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ fromArray(defs): Router</text>
+<text x="42" y="407" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ resolve(r: Request): array</text>
+</g>
+<g><rect x="268" y="330" width="183" height="147" rx="6" fill="#fff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M268 336 a6 6 0 0 1 6 -6 h171 a6 6 0 0 1 6 6 v16 h-183 z" fill="#f1f5f9" stroke="none"/>
+<text x="359.5" y="346" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Request</text>
+<line x1="268" x2="451" y1="352" y2="352" stroke="#64748b" stroke-width="1"/>
+<text x="278" y="367" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- method: string</text>
+<text x="278" y="382" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- query: array</text>
+<text x="278" y="397" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- body: array</text>
+<line x1="268" x2="451" y1="407" y2="407" stroke="#64748b" stroke-width="1"/>
+<text x="278" y="422" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ fromGlobals(): Request</text>
+<text x="278" y="437" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ route(): string</text>
+<text x="278" y="452" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ input(key): mixed</text>
+<text x="278" y="467" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ id(): ?int</text>
+</g>
+<g><rect x="477" y="330" width="243" height="147" rx="6" fill="#fff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M477 336 a6 6 0 0 1 6 -6 h231 a6 6 0 0 1 6 6 v16 h-243 z" fill="#f1f5f9" stroke="none"/>
+<text x="598.5" y="346" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Response</text>
+<line x1="477" x2="720" y1="352" y2="352" stroke="#64748b" stroke-width="1"/>
+<text x="487" y="367" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- body: string</text>
+<text x="487" y="382" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- status: int</text>
+<text x="487" y="397" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- headers: array</text>
+<line x1="477" x2="720" y1="407" y2="407" stroke="#64748b" stroke-width="1"/>
+<text x="487" y="422" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ html(body, status): Response</text>
+<text x="487" y="437" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ redirect(url): Response</text>
+<text x="487" y="452" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ csv(name, head, rows): Response</text>
+<text x="487" y="467" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ send(): void</text>
+</g>
+<g><rect x="746" y="330" width="183" height="117" rx="6" fill="#fff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M746 336 a6 6 0 0 1 6 -6 h171 a6 6 0 0 1 6 6 v16 h-183 z" fill="#f1f5f9" stroke="none"/>
+<text x="837.5" y="346" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Session</text>
+<line x1="746" x2="929" y1="352" y2="352" stroke="#64748b" stroke-width="1"/>
+<text x="756" y="367" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- storage: array&amp;</text>
+<line x1="746" x2="929" y1="377" y2="377" stroke="#64748b" stroke-width="1"/>
+<text x="756" y="392" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ flash(type, msg): void</text>
+<text x="756" y="407" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ csrfToken(): string</text>
+<text x="756" y="422" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ isValidCsrf(t): bool</text>
+<text x="756" y="437" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ activeUserId(): ?int</text>
+</g>
+<g><rect x="955" y="330" width="210" height="117" rx="6" fill="#fff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M955 336 a6 6 0 0 1 6 -6 h198 a6 6 0 0 1 6 6 v16 h-210 z" fill="#f1f5f9" stroke="none"/>
+<text x="1060.0" y="346" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">View</text>
+<line x1="955" x2="1165" y1="352" y2="352" stroke="#64748b" stroke-width="1"/>
+<text x="965" y="367" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- viewsPath: string</text>
+<text x="965" y="382" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- shared: array</text>
+<line x1="955" x2="1165" y1="392" y2="392" stroke="#64748b" stroke-width="1"/>
+<text x="965" y="407" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ render(tpl, data): string</text>
+<text x="965" y="422" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ partial(tpl, data): string</text>
+<text x="965" y="437" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ escape(v): string</text>
+</g>
+<g><rect x="1191" y="330" width="190" height="117" rx="6" fill="#fff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M1191 336 a6 6 0 0 1 6 -6 h178 a6 6 0 0 1 6 6 v16 h-190 z" fill="#f1f5f9" stroke="none"/>
+<text x="1286.0" y="346" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Container</text>
+<line x1="1191" x2="1381" y1="352" y2="352" stroke="#64748b" stroke-width="1"/>
+<text x="1201" y="367" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- factories: array</text>
+<text x="1201" y="382" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- instances: array</text>
+<line x1="1191" x2="1381" y1="392" y2="392" stroke="#64748b" stroke-width="1"/>
+<text x="1201" y="407" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ get(id: string): object</text>
+<text x="1201" y="422" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ config(section): array</text>
+<text x="1201" y="437" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ database(): Database</text>
+</g>
+<g><rect x="1407" y="330" width="183" height="146" rx="6" fill="#fff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M1407 336 a6 6 0 0 1 6 -6 h171 a6 6 0 0 1 6 6 v30 h-183 z" fill="#f1f5f9" stroke="none"/>
+<text x="1498.5" y="345" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#64748b">«singleton»</text>
+<text x="1498.5" y="360" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Database</text>
+<line x1="1407" x2="1590" y1="366" y2="366" stroke="#64748b" stroke-width="1"/>
+<text x="1417" y="381" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- instance: Database</text>
+<text x="1417" y="396" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- connection: mysqli</text>
+<line x1="1407" x2="1590" y1="406" y2="406" stroke="#64748b" stroke-width="1"/>
+<text x="1417" y="421" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ connect(cfg): Database</text>
+<text x="1417" y="436" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ connection(): mysqli</text>
+<text x="1417" y="451" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ transaction(fn): mixed</text>
+<text x="1417" y="466" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ isConnected(): bool</text>
+</g>
+<g><rect x="676" y="567" width="270" height="191" rx="6" fill="#fff" stroke="#8b5cf6" stroke-width="1.4"/>
+<path d="M676 573 a6 6 0 0 1 6 -6 h258 a6 6 0 0 1 6 6 v30 h-270 z" fill="#f5f3ff" stroke="none"/>
+<text x="811.0" y="582" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#64748b">«abstract»</text>
+<text x="811.0" y="597" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" font-style="italic">Controller</text>
+<line x1="676" x2="946" y1="603" y2="603" stroke="#8b5cf6" stroke-width="1"/>
+<text x="686" y="618" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155"># request: Request</text>
+<text x="686" y="633" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155"># session: Session</text>
+<text x="686" y="648" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155"># view: View</text>
+<text x="686" y="663" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155"># container: Container</text>
+<line x1="676" x2="946" y1="673" y2="673" stroke="#8b5cf6" stroke-width="1"/>
+<text x="686" y="688" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a"># render(tpl, data, status): Response</text>
+<text x="686" y="703" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a"># redirect(route, params): Response</text>
+<text x="686" y="718" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a"># verifyCsrf(): void</text>
+<text x="686" y="733" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a"># activeUser(): ?User</text>
+<text x="686" y="748" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a"># requireUser(): User</text>
+</g>
+<g><rect x="370" y="838" width="191" height="55" rx="6" fill="#fff" stroke="#8b5cf6" stroke-width="1.4"/>
+<path d="M370 844 a6 6 0 0 1 6 -6 h179 a6 6 0 0 1 6 6 v16 h-191 z" fill="#f5f3ff" stroke="none"/>
+<text x="465.5" y="854" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">DashboardController</text>
+<line x1="370" x2="561" y1="860" y2="860" stroke="#8b5cf6" stroke-width="1"/>
+<line x1="370" x2="561" y1="868" y2="868" stroke="#8b5cf6" stroke-width="1"/>
+<text x="380" y="883" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ index(): Response</text>
+</g>
+<g><rect x="621" y="838" width="165" height="145" rx="6" fill="#fff" stroke="#8b5cf6" stroke-width="1.4"/>
+<path d="M621 844 a6 6 0 0 1 6 -6 h153 a6 6 0 0 1 6 6 v16 h-165 z" fill="#f5f3ff" stroke="none"/>
+<text x="703.5" y="854" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">RecordController</text>
+<line x1="621" x2="786" y1="860" y2="860" stroke="#8b5cf6" stroke-width="1"/>
+<line x1="621" x2="786" y1="868" y2="868" stroke="#8b5cf6" stroke-width="1"/>
+<text x="631" y="883" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ create(): Response</text>
+<text x="631" y="898" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ store(): Response</text>
+<text x="631" y="913" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ show(): Response</text>
+<text x="631" y="928" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ edit(): Response</text>
+<text x="631" y="943" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ update(): Response</text>
+<text x="631" y="958" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ destroy(): Response</text>
+<text x="631" y="973" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ export(): Response</text>
+</g>
+<g><rect x="846" y="838" width="163" height="145" rx="6" fill="#fff" stroke="#8b5cf6" stroke-width="1.4"/>
+<path d="M846 844 a6 6 0 0 1 6 -6 h151 a6 6 0 0 1 6 6 v16 h-163 z" fill="#f5f3ff" stroke="none"/>
+<text x="927.5" y="854" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">UserController</text>
+<line x1="846" x2="1009" y1="860" y2="860" stroke="#8b5cf6" stroke-width="1"/>
+<line x1="846" x2="1009" y1="868" y2="868" stroke="#8b5cf6" stroke-width="1"/>
+<text x="856" y="883" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ index(): Response</text>
+<text x="856" y="898" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ create(): Response</text>
+<text x="856" y="913" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ store(): Response</text>
+<text x="856" y="928" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ edit(): Response</text>
+<text x="856" y="943" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ update(): Response</text>
+<text x="856" y="958" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ destroy(): Response</text>
+<text x="856" y="973" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ switch(): Response</text>
+</g>
+<g><rect x="1069" y="838" width="182" height="115" rx="6" fill="#fff" stroke="#8b5cf6" stroke-width="1.4"/>
+<path d="M1069 844 a6 6 0 0 1 6 -6 h170 a6 6 0 0 1 6 6 v16 h-182 z" fill="#f5f3ff" stroke="none"/>
+<text x="1160.0" y="854" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">CategoryController</text>
+<line x1="1069" x2="1251" y1="860" y2="860" stroke="#8b5cf6" stroke-width="1"/>
+<line x1="1069" x2="1251" y1="868" y2="868" stroke="#8b5cf6" stroke-width="1"/>
+<text x="1079" y="883" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ index(): Response</text>
+<text x="1079" y="898" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ store(): Response</text>
+<text x="1079" y="913" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ update(): Response</text>
+<text x="1079" y="928" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ toggle(): Response</text>
+<text x="1079" y="943" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ destroy(): Response</text>
+</g>
+</svg>

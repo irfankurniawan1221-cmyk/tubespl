@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1675" height="1058" viewBox="0 0 1675 1058">
+<rect width="1675" height="1058" fill="#ffffff"/>
+<text x="32" y="40" text-anchor="start" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Class Diagram — Service &amp; Repository (logika bisnis dan akses data)</text>
+<text x="32" y="62" text-anchor="start" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#64748b">Template Method: query ditulis sekali di kelas abstrak, nama tabel diberikan subclass In/Out.</text>
+<path d="M746.0 551 L746.0 584" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M255.0 584 L1180.0 584" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M255.0 584 L255.0 618" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M521.0 584 L521.0 618" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M847.0 584 L847.0 618" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M1180.0 584 L1180.0 618" fill="none" stroke="#475569" stroke-width="1.3"/>
+<polygon points="746.0,538 738.0,551 754.0,551" fill="#fff" stroke="#475569" stroke-width="1.3"/>
+<path d="M847.0 775 L847.0 808" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M722.0 808 L975.0 808" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M722.0 808 L722.0 842" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M975.0 808 L975.0 842" fill="none" stroke="#475569" stroke-width="1.3"/>
+<polygon points="847.0,762 839.0,775 855.0,775" fill="#fff" stroke="#475569" stroke-width="1.3"/>
+<path d="M1180.0 775 L1180.0 808" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M1180.0 808 L1515.0 808" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M1242.0 808 L1242.0 842" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M1515.0 808 L1515.0 842" fill="none" stroke="#475569" stroke-width="1.3"/>
+<polygon points="1180.0,762 1172.0,775 1188.0,775" fill="#fff" stroke="#475569" stroke-width="1.3"/>
+<path d="M861 444.0 L981 444.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<path d="M971 438.0 L981 444.0 L971 450.0" fill="none" stroke="#475569" stroke-width="1.3"/>
+<text x="921.0" y="436.0" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#475569">1</text>
+<path d="M62 100 L62 78 L1325.0 78 L1325.0 100" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="6 4"/>
+<path d="M395 78 L395 100" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="6 4"/>
+<path d="M681 78 L681 100" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="6 4"/>
+<path d="M914 78 L914 100" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="6 4"/>
+<path d="M1319.0 90 L1325.0 100 L1331.0 90" fill="none" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="1333.0" y="72" text-anchor="start" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="400" fill="#64748b">«use» validasi input</text>
+<path d="M491.0 748 L491.0 792 L337.5 792 L337.5 842" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="6 4"/>
+<path d="M331.5 832 L337.5 842 L343.5 832" fill="none" stroke="#94a3b8" stroke-width="1.3"/>
+<path d="M337.5 792 L117.0 792 L117.0 842" fill="none" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="6 4"/>
+<path d="M111.0 832 L117.0 842 L123.0 832" fill="none" stroke="#94a3b8" stroke-width="1.3"/>
+<text x="32" y="1028" text-anchor="start" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="11" font-weight="400" fill="#64748b">Relasi service → repository ditunjukkan oleh atribut bertipe repository (constructor injection lewat Container). Semua query memakai prepared statement di BaseRepository::run().</text>
+<g><rect x="32" y="100" width="303" height="222" rx="6" fill="#fff" stroke="#3b82f6" stroke-width="1.4"/>
+<path d="M32 106 a6 6 0 0 1 6 -6 h291 a6 6 0 0 1 6 6 v16 h-303 z" fill="#eff6ff" stroke="none"/>
+<text x="183.5" y="116" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">RecordService</text>
+<line x1="32" x2="335" y1="122" y2="122" stroke="#3b82f6" stroke-width="1"/>
+<text x="42" y="137" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- db: Database</text>
+<text x="42" y="152" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- records: DailyRecordRepository</text>
+<text x="42" y="167" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- inDetails: InDetailRepository</text>
+<text x="42" y="182" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- outDetails: OutDetailRepository</text>
+<text x="42" y="197" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- inCategories: InCategoryRepository</text>
+<text x="42" y="212" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- outCategories: OutCategoryRepository</text>
+<line x1="32" x2="335" y1="222" y2="222" stroke="#3b82f6" stroke-width="1"/>
+<text x="42" y="237" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ create(u: User, input): int</text>
+<text x="42" y="252" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ update(u: User, id, input): void</text>
+<text x="42" y="267" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ delete(u: User, id): DailyRecord</text>
+<text x="42" y="282" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ getWithDetails(id, u: User): DailyRecord</text>
+<text x="42" y="297" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ validate(u, input, existing): array</text>
+<text x="42" y="312" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ categoryOptions(r): array</text>
+</g>
+<g><rect x="365" y="100" width="256" height="132" rx="6" fill="#fff" stroke="#3b82f6" stroke-width="1.4"/>
+<path d="M365 106 a6 6 0 0 1 6 -6 h244 a6 6 0 0 1 6 6 v16 h-256 z" fill="#eff6ff" stroke="none"/>
+<text x="493.0" y="116" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">StatisticsService</text>
+<line x1="365" x2="621" y1="122" y2="122" stroke="#3b82f6" stroke-width="1"/>
+<text x="375" y="137" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- records: DailyRecordRepository</text>
+<text x="375" y="152" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- inDetails: InDetailRepository</text>
+<text x="375" y="167" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- outDetails: OutDetailRepository</text>
+<line x1="365" x2="621" y1="177" y2="177" stroke="#3b82f6" stroke-width="1"/>
+<text x="375" y="192" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ dailySummary(u: User): array</text>
+<text x="375" y="207" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ chartSeries(u: User, days): array</text>
+<text x="375" y="222" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ periodStats(u: User, p): array</text>
+</g>
+<g><rect x="651" y="100" width="203" height="132" rx="6" fill="#fff" stroke="#3b82f6" stroke-width="1.4"/>
+<path d="M651 106 a6 6 0 0 1 6 -6 h191 a6 6 0 0 1 6 6 v16 h-203 z" fill="#eff6ff" stroke="none"/>
+<text x="752.5" y="116" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">UserService</text>
+<line x1="651" x2="854" y1="122" y2="122" stroke="#3b82f6" stroke-width="1"/>
+<text x="661" y="137" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- users: UserRepository</text>
+<text x="661" y="152" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- genders: string[]</text>
+<line x1="651" x2="854" y1="162" y2="162" stroke="#3b82f6" stroke-width="1"/>
+<text x="661" y="177" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ create(input): User</text>
+<text x="661" y="192" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ update(id, input): User</text>
+<text x="661" y="207" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ delete(id): User</text>
+<text x="661" y="222" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ validate(input, id): User</text>
+</g>
+<g><rect x="884" y="100" width="276" height="132" rx="6" fill="#fff" stroke="#3b82f6" stroke-width="1.4"/>
+<path d="M884 106 a6 6 0 0 1 6 -6 h264 a6 6 0 0 1 6 6 v16 h-276 z" fill="#eff6ff" stroke="none"/>
+<text x="1022.0" y="116" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">CategoryService</text>
+<line x1="884" x2="1160" y1="122" y2="122" stroke="#3b82f6" stroke-width="1"/>
+<text x="894" y="137" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- inCategories: InCategoryRepository</text>
+<text x="894" y="152" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- outCategories: OutCategoryRepository</text>
+<line x1="884" x2="1160" y1="162" y2="162" stroke="#3b82f6" stroke-width="1"/>
+<text x="894" y="177" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ create(t: EntryType, input): int</text>
+<text x="894" y="192" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ update(t, id, input): void</text>
+<text x="894" y="207" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ toggle(t, id): Category</text>
+<text x="894" y="222" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ delete(t, id): Category</text>
+</g>
+<g><rect x="1190" y="100" width="270" height="132" rx="6" fill="#fff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M1190 106 a6 6 0 0 1 6 -6 h258 a6 6 0 0 1 6 6 v16 h-270 z" fill="#f1f5f9" stroke="none"/>
+<text x="1325.0" y="116" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Validator</text>
+<line x1="1190" x2="1460" y1="122" y2="122" stroke="#64748b" stroke-width="1"/>
+<text x="1200" y="137" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">- errors: array</text>
+<line x1="1190" x2="1460" y1="147" y2="147" stroke="#64748b" stroke-width="1"/>
+<text x="1200" y="162" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ required(f, v, label): self</text>
+<text x="1200" y="177" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ date(f, v, label): self</text>
+<text x="1200" y="192" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ numberBetween(f, v, min, max): self</text>
+<text x="1200" y="207" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ notFuture(f, v, label): self</text>
+<text x="1200" y="222" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ throwIfFailed(): void</text>
+</g>
+<g><rect x="631" y="392" width="230" height="146" rx="6" fill="#fff" stroke="#10b981" stroke-width="1.4"/>
+<path d="M631 398 a6 6 0 0 1 6 -6 h218 a6 6 0 0 1 6 6 v30 h-230 z" fill="#ecfdf5" stroke="none"/>
+<text x="746.0" y="407" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#64748b">«abstract»</text>
+<text x="746.0" y="422" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" font-style="italic">BaseRepository</text>
+<line x1="631" x2="861" y1="428" y2="428" stroke="#10b981" stroke-width="1"/>
+<text x="641" y="443" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155"># db: Database</text>
+<line x1="631" x2="861" y1="453" y2="453" stroke="#10b981" stroke-width="1"/>
+<text x="641" y="468" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a"># fetchAll(sql, params): array</text>
+<text x="641" y="483" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a"># fetchOne(sql, params): ?array</text>
+<text x="641" y="498" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a"># insert(sql, params): int</text>
+<text x="641" y="513" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a"># execute(sql, params): int</text>
+<text x="641" y="528" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">- run(sql, params): mysqli_stmt</text>
+</g>
+<g><rect x="981" y="402" width="183" height="84" rx="6" fill="#fff" stroke="#64748b" stroke-width="1.4"/>
+<path d="M981 408 a6 6 0 0 1 6 -6 h171 a6 6 0 0 1 6 6 v30 h-183 z" fill="#f1f5f9" stroke="none"/>
+<text x="1072.5" y="417" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#64748b">«singleton»</text>
+<text x="1072.5" y="432" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Database</text>
+<line x1="981" x2="1164" y1="438" y2="438" stroke="#64748b" stroke-width="1"/>
+<line x1="981" x2="1164" y1="446" y2="446" stroke="#64748b" stroke-width="1"/>
+<text x="991" y="461" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ connection(): mysqli</text>
+<text x="991" y="476" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ transaction(fn): mixed</text>
+</g>
+<g><rect x="167" y="618" width="176" height="130" rx="6" fill="#fff" stroke="#10b981" stroke-width="1.4"/>
+<path d="M167 624 a6 6 0 0 1 6 -6 h164 a6 6 0 0 1 6 6 v16 h-176 z" fill="#ecfdf5" stroke="none"/>
+<text x="255.0" y="634" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">UserRepository</text>
+<line x1="167" x2="343" y1="640" y2="640" stroke="#10b981" stroke-width="1"/>
+<line x1="167" x2="343" y1="648" y2="648" stroke="#10b981" stroke-width="1"/>
+<text x="177" y="663" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ all(): User[]</text>
+<text x="177" y="678" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ find(id): ?User</text>
+<text x="177" y="693" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ create(u: User): int</text>
+<text x="177" y="708" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ update(u: User): bool</text>
+<text x="177" y="723" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ delete(id): bool</text>
+<text x="177" y="738" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ countRecords(id): int</text>
+</g>
+<g><rect x="383" y="618" width="276" height="130" rx="6" fill="#fff" stroke="#10b981" stroke-width="1.4"/>
+<path d="M383 624 a6 6 0 0 1 6 -6 h264 a6 6 0 0 1 6 6 v16 h-276 z" fill="#ecfdf5" stroke="none"/>
+<text x="521.0" y="634" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">DailyRecordRepository</text>
+<line x1="383" x2="659" y1="640" y2="640" stroke="#10b981" stroke-width="1"/>
+<line x1="383" x2="659" y1="648" y2="648" stroke="#10b981" stroke-width="1"/>
+<text x="393" y="663" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ find(id, userId): ?DailyRecord</text>
+<text x="393" y="678" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ paginate(uid, f, page, n): Paginator</text>
+<text x="393" y="693" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ between(uid, from, to): array</text>
+<text x="393" y="708" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ aggregate(uid, from, to): array</text>
+<text x="393" y="723" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ existsForDate(uid, date): bool</text>
+<text x="393" y="738" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ create / update / delete(...)</text>
+</g>
+<g><rect x="699" y="618" width="296" height="144" rx="6" fill="#fff" stroke="#10b981" stroke-width="1.4"/>
+<path d="M699 624 a6 6 0 0 1 6 -6 h284 a6 6 0 0 1 6 6 v30 h-296 z" fill="#ecfdf5" stroke="none"/>
+<text x="847.0" y="633" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#64748b">«abstract»</text>
+<text x="847.0" y="648" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" font-style="italic">CalorieDetailRepository</text>
+<line x1="699" x2="995" y1="654" y2="654" stroke="#10b981" stroke-width="1"/>
+<line x1="699" x2="995" y1="662" y2="662" stroke="#10b981" stroke-width="1"/>
+<text x="709" y="677" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a" font-style="italic"># table(): string {abstract}</text>
+<text x="709" y="692" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a" font-style="italic"># makeEntry(row): CalorieEntry {abstract}</text>
+<text x="709" y="707" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ findByRecord(id): CalorieEntry[]</text>
+<text x="709" y="722" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ insertForRecord(id, e): int</text>
+<text x="709" y="737" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ deleteByRecord(id): int</text>
+<text x="709" y="752" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ totalsByCategory(uid, from, to): array</text>
+</g>
+<g><rect x="1035" y="618" width="290" height="144" rx="6" fill="#fff" stroke="#10b981" stroke-width="1.4"/>
+<path d="M1035 624 a6 6 0 0 1 6 -6 h278 a6 6 0 0 1 6 6 v30 h-290 z" fill="#ecfdf5" stroke="none"/>
+<text x="1180.0" y="633" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#64748b">«abstract»</text>
+<text x="1180.0" y="648" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a" font-style="italic">CategoryRepository</text>
+<line x1="1035" x2="1325" y1="654" y2="654" stroke="#10b981" stroke-width="1"/>
+<line x1="1035" x2="1325" y1="662" y2="662" stroke="#10b981" stroke-width="1"/>
+<text x="1045" y="677" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a" font-style="italic"># table(): string {abstract}</text>
+<text x="1045" y="692" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a" font-style="italic"># makeCategory(row): Category {abstract}</text>
+<text x="1045" y="707" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ all(onlyActive): Category[]</text>
+<text x="1045" y="722" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ create / update(...)</text>
+<text x="1045" y="737" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ setActive(id, bool): void</text>
+<text x="1045" y="752" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ usageCount(id): int</text>
+</g>
+<g><rect x="607" y="842" width="230" height="55" rx="6" fill="#fff" stroke="#10b981" stroke-width="1.4"/>
+<path d="M607 848 a6 6 0 0 1 6 -6 h218 a6 6 0 0 1 6 6 v16 h-230 z" fill="#ecfdf5" stroke="none"/>
+<text x="722.0" y="858" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">InDetailRepository</text>
+<line x1="607" x2="837" y1="864" y2="864" stroke="#10b981" stroke-width="1"/>
+<line x1="607" x2="837" y1="872" y2="872" stroke="#10b981" stroke-width="1"/>
+<text x="617" y="887" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a"># table(): &quot;calorie_in_details&quot;</text>
+</g>
+<g><rect x="857" y="842" width="236" height="55" rx="6" fill="#fff" stroke="#10b981" stroke-width="1.4"/>
+<path d="M857 848 a6 6 0 0 1 6 -6 h224 a6 6 0 0 1 6 6 v16 h-236 z" fill="#ecfdf5" stroke="none"/>
+<text x="975.0" y="858" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">OutDetailRepository</text>
+<line x1="857" x2="1093" y1="864" y2="864" stroke="#10b981" stroke-width="1"/>
+<line x1="857" x2="1093" y1="872" y2="872" stroke="#10b981" stroke-width="1"/>
+<text x="867" y="887" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a"># table(): &quot;calorie_out_details&quot;</text>
+</g>
+<g><rect x="1117" y="842" width="250" height="55" rx="6" fill="#fff" stroke="#10b981" stroke-width="1.4"/>
+<path d="M1117 848 a6 6 0 0 1 6 -6 h238 a6 6 0 0 1 6 6 v16 h-250 z" fill="#ecfdf5" stroke="none"/>
+<text x="1242.0" y="858" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">InCategoryRepository</text>
+<line x1="1117" x2="1367" y1="864" y2="864" stroke="#10b981" stroke-width="1"/>
+<line x1="1117" x2="1367" y1="872" y2="872" stroke="#10b981" stroke-width="1"/>
+<text x="1127" y="887" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a"># table(): &quot;calorie_in_categories&quot;</text>
+</g>
+<g><rect x="1387" y="842" width="256" height="55" rx="6" fill="#fff" stroke="#10b981" stroke-width="1.4"/>
+<path d="M1387 848 a6 6 0 0 1 6 -6 h244 a6 6 0 0 1 6 6 v16 h-256 z" fill="#ecfdf5" stroke="none"/>
+<text x="1515.0" y="858" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">OutCategoryRepository</text>
+<line x1="1387" x2="1643" y1="864" y2="864" stroke="#10b981" stroke-width="1"/>
+<line x1="1387" x2="1643" y1="872" y2="872" stroke="#10b981" stroke-width="1"/>
+<text x="1397" y="887" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a"># table(): &quot;calorie_out_categories&quot;</text>
+</g>
+<g><rect x="226" y="842" width="223" height="146" rx="6" fill="#fff" stroke="#f97316" stroke-width="1.4"/>
+<path d="M226 848 a6 6 0 0 1 6 -6 h211 a6 6 0 0 1 6 6 v30 h-223 z" fill="#fff7ed" stroke="none"/>
+<text x="337.5" y="857" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#64748b">«value object»</text>
+<text x="337.5" y="872" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">RecordFilter</text>
+<line x1="226" x2="449" y1="878" y2="878" stroke="#f97316" stroke-width="1"/>
+<text x="236" y="893" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">+ search: string</text>
+<text x="236" y="908" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">+ month: string</text>
+<text x="236" y="923" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">+ range: string</text>
+<line x1="226" x2="449" y1="933" y2="933" stroke="#f97316" stroke-width="1"/>
+<text x="236" y="948" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ fromRequest(r): RecordFilter</text>
+<text x="236" y="963" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ status(): ?BalanceStatus</text>
+<text x="236" y="978" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ dateBounds(): array</text>
+</g>
+<g><rect x="32" y="842" width="170" height="146" rx="6" fill="#fff" stroke="#f97316" stroke-width="1.4"/>
+<path d="M32 848 a6 6 0 0 1 6 -6 h158 a6 6 0 0 1 6 6 v30 h-170 z" fill="#fff7ed" stroke="none"/>
+<text x="117.0" y="857" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="10.5" fill="#64748b">«value object»</text>
+<text x="117.0" y="872" text-anchor="middle" font-family="'DejaVu Sans', 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Paginator</text>
+<line x1="32" x2="202" y1="878" y2="878" stroke="#f97316" stroke-width="1"/>
+<text x="42" y="893" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">+ items: array</text>
+<text x="42" y="908" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">+ total: int</text>
+<text x="42" y="923" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#334155">+ page: int</text>
+<line x1="32" x2="202" y1="933" y2="933" stroke="#f97316" stroke-width="1"/>
+<text x="42" y="948" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ from(): int</text>
+<text x="42" y="963" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ to(): int</text>
+<text x="42" y="978" font-family="'DejaVu Sans Mono', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#0f172a">+ pageNumbers(): array</text>
+</g>
+</svg>
